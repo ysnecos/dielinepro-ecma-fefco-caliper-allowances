@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dielinepro-mcp-server"
+version = "2026.12.7"
+description = "Parametric ECMA folding carton, FEFCO corrugated mailer, and V-groove rigid box 1:1 CAD dieline generator (.PDF OCG, .DXF, .SVG)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Alex Gao", email = "support@dimdesk.com"}]
+dependencies = []
+
+[project.scripts]
+dielinepro-mcp = "mcp_server.server:main"

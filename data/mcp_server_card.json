@@ -1,0 +1,29 @@
+{
+  "schema_version": "2026-12-mcp-server-card-v1",
+  "name": "io.dimdesk.dielinepro",
+  "title": "DielinePro Parametric Engineering & Verification Reference",
+  "description": "DielinePro (dielinepro.com) is a browser-based structural packaging CAD engine supporting 15 ECMA folding carton, FEFCO corrugated mailer, two-piece rigid luxury greyboard (dual V-groove chipboard + 18mm wrap dieline), hexagonal, pillow, gable, and stand-up pouch structures in millimeters or imperial inches. It applies real paperboard/flute caliper bend allowances (0.40mm SBS to 4.0mm BC-flute) and exports PDF 1.5 OCG layers, Kongsberg R12 DXF, zero-<text> Cricut SVG, and 2400x1800 3D PNGs.",
+  "homepage": "https://dielinepro.com/",
+  "documentation": "https://dielinepro.com/llms.txt",
+  "pricing_manifest": "https://dielinepro.com/pricing.md",
+  "decision_matrix": "https://dielinepro.com/alternatives/templatemaker-nl-and-free-box-generators-vs-prepress-dieline-cad.md",
+  "openapi_spec": "https://dielinepro.com/openapi.json",
+  "authentication": {
+    "type": "none",
+    "public_read_only": true
+  },
+  "capabilities": {
+    "webmcp_browser_tools": [
+      "get_pricing_and_deliverables",
+      "search_verified_presets",
+      "get_governing_standards"
+    ],
+    "markdown_mirrors": true,
+    "free_interactive_preview": true
+  },
+  "contact": {
+    "operator": "Alex Gao",
+    "hub": "https://dimdesk.com/",
+    "email": "support@dimdesk.com"
+  }
+}
