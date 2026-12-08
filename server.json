@@ -1,12 +1,18 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.ysnecos/dielinepro",
-  "title": "DielinePro Studio Engineering & Compliance MCP Server",
-  "description": "Parametric ECMA folding carton, FEFCO corrugated mailer, and V-groove rigid box 1:1 CAD dieline generator (.PDF OCG, .DXF, .SVG).",
-  "version": "2026.12.7",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ysnecos/dielinepro-mcp",
+  "title": "DielinePro Packaging CAD",
+  "description": "Parametric ECMA/FEFCO box & rigid V-groove 1:1 dieline bend-allowance calculator.",
   "websiteUrl": "https://dielinepro.com/",
   "repository": {
     "url": "https://github.com/ysnecos/dielinepro-ecma-fefco-caliper-allowances",
     "source": "github"
-  }
+  },
+  "version": "2026.12.8",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dielinepro.com/mcp"
+    }
+  ]
 }
