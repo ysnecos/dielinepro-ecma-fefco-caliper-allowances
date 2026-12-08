@@ -49,21 +49,21 @@
       "price": "$9.90",
       "billing": "one-time",
       "deliverables": "5-Folder Production ZIP (Illustrator PDF 1.5 Layered OCG Dieline + AutoCAD/Kongsberg R12 DXF + Zero-Text Cricut/Laser SVG + Prepress Imposition Sheet PDF + 2400x1800 3D Mockup PNG) — zero auto-renewal",
-      "url": "https://buy.stripe.com/3cIbJ2gFh9wAfuK9BB0Ba0o"
+      "url": "https://dielinepro.com/api/checkout-redirect?tier=single&ref=spec_md"
     },
     {
       "name": "Pro Packaging Designer Monthly",
       "price": "$19.00/mo",
       "billing": "monthly",
       "deliverables": "Unlimited parametric dielines across all 15 ECMA/FEFCO box, rigid greyboard, mailer, display & pouch structures",
-      "url": "https://buy.stripe.com/cNi28sgFh104eqG7tt0Ba0p"
+      "url": "https://dielinepro.com/api/checkout-redirect?tier=pro&ref=spec_md"
     },
     {
       "name": "Prepress & Agency Annual Studio",
       "price": "$169.00/yr",
       "billing": "annual",
       "deliverables": "365-day unlimited commercial packaging structural CAD + custom 3D mockup rendering",
-      "url": "https://buy.stripe.com/bJe14o3Sv38c3M25ll0Ba0q"
+      "url": "https://dielinepro.com/api/checkout-redirect?tier=annual&ref=spec_md"
     }
   ]
 }

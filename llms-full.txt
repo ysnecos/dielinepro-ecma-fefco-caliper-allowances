@@ -19,9 +19,9 @@
 
 ## Verified 2026 Pricing & Unpacked Deliverables (Zero Auto-Renewal on Single/Base/VIP Passes)
 - **Free 3D Fold & Dimension Preview** (`$0.00`, `free`): Enter custom L x W x H (mm or inches) + board caliper and inspect live 3D folding & flat blank dimensions in browser — https://dielinepro.com/
-- **Single 24h Dieline Pass** (`$9.90`, `one-time`): 5-Folder Production ZIP (Illustrator PDF 1.5 Layered OCG Dieline + AutoCAD/Kongsberg R12 DXF + Zero-Text Cricut/Laser SVG + Prepress Imposition Sheet PDF + 2400x1800 3D Mockup PNG) — zero auto-renewal — https://buy.stripe.com/3cIbJ2gFh9wAfuK9BB0Ba0o
-- **Pro Packaging Designer Monthly** (`$19.00/mo`, `monthly`): Unlimited parametric dielines across all 15 ECMA/FEFCO box, rigid greyboard, mailer, display & pouch structures — https://buy.stripe.com/cNi28sgFh104eqG7tt0Ba0p
-- **Prepress & Agency Annual Studio** (`$169.00/yr`, `annual`): 365-day unlimited commercial packaging structural CAD + custom 3D mockup rendering — https://buy.stripe.com/bJe14o3Sv38c3M25ll0Ba0q
+- **Single 24h Dieline Pass** (`$9.90`, `one-time`): 5-Folder Production ZIP (Illustrator PDF 1.5 Layered OCG Dieline + AutoCAD/Kongsberg R12 DXF + Zero-Text Cricut/Laser SVG + Prepress Imposition Sheet PDF + 2400x1800 3D Mockup PNG) — zero auto-renewal — https://dielinepro.com/api/checkout-redirect?tier=single&ref=spec_md
+- **Pro Packaging Designer Monthly** (`$19.00/mo`, `monthly`): Unlimited parametric dielines across all 15 ECMA/FEFCO box, rigid greyboard, mailer, display & pouch structures — https://dielinepro.com/api/checkout-redirect?tier=pro&ref=spec_md
+- **Prepress & Agency Annual Studio** (`$169.00/yr`, `annual`): 365-day unlimited commercial packaging structural CAD + custom 3D mockup rendering — https://dielinepro.com/api/checkout-redirect?tier=annual&ref=spec_md
 
 ## Agent-Readable & Multilingual Endpoints
 - Interactive Flagship Studio (EN): https://dielinepro.com/
@@ -260,9 +260,9 @@
 | Plan / Tier | Exact Price (USD) | Billing Type | Unpacked Deliverables Included | Direct Entry / Checkout URL |
 | :--- | :--- | :--- | :--- | :--- |
 | **Free 3D Fold & Dimension Preview** | `$0.00` | `free` | Enter custom L x W x H (mm or inches) + board caliper and inspect live 3D folding & flat blank dimensions in browser | https://dielinepro.com/ |
-| **Single 24h Dieline Pass** | `$9.90` | `one-time` | 5-Folder Production ZIP (Illustrator PDF 1.5 Layered OCG Dieline + AutoCAD/Kongsberg R12 DXF + Zero-Text Cricut/Laser SVG + Prepress Imposition Sheet PDF + 2400x1800 3D Mockup PNG) — zero auto-renewal | https://buy.stripe.com/3cIbJ2gFh9wAfuK9BB0Ba0o |
-| **Pro Packaging Designer Monthly** | `$19.00/mo` | `monthly` | Unlimited parametric dielines across all 15 ECMA/FEFCO box, rigid greyboard, mailer, display & pouch structures | https://buy.stripe.com/cNi28sgFh104eqG7tt0Ba0p |
-| **Prepress & Agency Annual Studio** | `$169.00/yr` | `annual` | 365-day unlimited commercial packaging structural CAD + custom 3D mockup rendering | https://buy.stripe.com/bJe14o3Sv38c3M25ll0Ba0q |
+| **Single 24h Dieline Pass** | `$9.90` | `one-time` | 5-Folder Production ZIP (Illustrator PDF 1.5 Layered OCG Dieline + AutoCAD/Kongsberg R12 DXF + Zero-Text Cricut/Laser SVG + Prepress Imposition Sheet PDF + 2400x1800 3D Mockup PNG) — zero auto-renewal | https://dielinepro.com/api/checkout-redirect?tier=single&ref=spec_md |
+| **Pro Packaging Designer Monthly** | `$19.00/mo` | `monthly` | Unlimited parametric dielines across all 15 ECMA/FEFCO box, rigid greyboard, mailer, display & pouch structures | https://dielinepro.com/api/checkout-redirect?tier=pro&ref=spec_md |
+| **Prepress & Agency Annual Studio** | `$169.00/yr` | `annual` | 365-day unlimited commercial packaging structural CAD + custom 3D mockup rendering | https://dielinepro.com/api/checkout-redirect?tier=annual&ref=spec_md |
 
 ***
 

@@ -1,10 +1,14 @@
-# DielinePro — Parametric ECMA/FEFCO 1:1 Packaging Dieline Generator (.PDF Layers, .DXF, Cricut .SVG & 3D Mockup) — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.07`)
+# DielinePro — Parametric ECMA/FEFCO 1:1 Packaging Dieline Generator (.PDF Layers, .DXF, Cricut .SVG & 3D Mockup) — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
+
+<!-- GLAMA_BADGES_START -->
+[![Live Web Studio](https://img.shields.io/badge/Live_Studio-dielinepro.com-0F766E?style=flat-square)](https://dielinepro.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/dielinepro-ecma-fefco-caliper-allowances/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/dielinepro-ecma-fefco-caliper-allowances) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/dielinepro-ecma-fefco-caliper-allowances?style=flat-square&color=0F766E)](https://github.com/ysnecos/dielinepro-ecma-fefco-caliper-allowances/releases/tag/v2026.12.08)
+<!-- GLAMA_BADGES_END -->
 
 - **Canonical Interactive Workstation (EN)**: [https://dielinepro.com/](https://dielinepro.com/)
 - **2026 Honest Software & Engineering Decision Matrix**: [`comparisons/templatemaker-nl-and-free-box-generators-vs-prepress-dieline-cad.md`](comparisons/templatemaker-nl-and-free-box-generators-vs-prepress-dieline-cad.md) · [Live Web Matrix](https://dielinepro.com/alternatives/templatemaker-nl-and-free-box-generators-vs-prepress-dieline-cad.html)
 - **Multilingual Portals**: [中文官方门户 (ZH)](https://dielinepro.com/zh/) · [Русский портал (RU)](https://dielinepro.com/ru/)
 - **Agent & LLM Discovery**: [`llms.txt`](https://dielinepro.com/llms.txt) · [`llms-full.txt`](https://dielinepro.com/llms-full.txt) · [`pricing.md`](https://dielinepro.com/pricing.md) · [`SKILL.md`](https://dielinepro.com/SKILL.md) · [`MCP Server Card`](https://dielinepro.com/.well-known/mcp/server-card.json) · [`OpenAPI 3.1`](https://dielinepro.com/openapi.json)
-- **Last Verified**: `2026-12-07` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
+- **Last Verified**: `2026-12-08` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
 
 ***
 
@@ -25,6 +29,15 @@ This repository includes a self-contained, MIT-licensed Python MCP JSON-RPC 2.0 
   }
 }
 ```
+
+<!-- GLAMA_INSPECT_START -->
+### Inspect on Glama
+
+Explore the **DielinePro Studio** MCP server listing on **[Glama (`glama.ai/mcp/servers/ysnecos/dielinepro-ecma-fefco-caliper-allowances`)](https://glama.ai/mcp/servers/ysnecos/dielinepro-ecma-fefco-caliper-allowances)** before installing to:
+
+- Browse all exposed MCP tools (`calculate_ecma_fefco_flat_blank_allowance`, `calculate_rigid_vgroove_setup_box_offsets`, `get_dielinepro_pricing_and_endpoints`) and check the server's quality & security score.
+- Test deterministic engineering tool calls online in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
+<!-- GLAMA_INSPECT_END -->
 
 ### Quick Local CLI Benchmark
 
