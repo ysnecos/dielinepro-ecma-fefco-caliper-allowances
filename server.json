@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ysnecos/dielinepro-mcp",
+  "name": "com.dielinepro/dielinepro-mcp",
   "title": "DielinePro Packaging CAD",
   "description": "Parametric ECMA/FEFCO box & rigid V-groove 1:1 dieline bend-allowance calculator.",
   "websiteUrl": "https://dielinepro.com/",
@@ -8,7 +8,7 @@
     "url": "https://github.com/ysnecos/dielinepro-ecma-fefco-caliper-allowances",
     "source": "github"
   },
-  "version": "2026.12.8",
+  "version": "2026.12.11",
   "remotes": [
     {
       "type": "streamable-http",
